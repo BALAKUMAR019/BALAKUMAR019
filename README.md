@@ -1,16 +1,34 @@
-## Hi there 👋
 
-<!--
-**BALAKUMAR019/BALAKUMAR019** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Balakumar 👋
 
-Here are some ideas to get you started:
+### Computer Science Engineering Student | Aspiring Software Engineer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎓 B.E. Computer Science and Engineering at KIT, Coimbatore.
+
+💻 Interested in Software Development, Artificial Intelligence and Machine Learning.
+
+🌱 Currently improving my skills in programming and full-stack development.
+
+🚀 Passionate about building real-world software solutions.
+
+## Technical Skills
+
+- **Languages:** Python, Java, C++
+- **Web:** HTML, CSS, JavaScript
+- **Database:** SQL, SQLite
+- **Tools:** Git, GitHub
+- **Interests:** AI, Machine Learning, Software Development
+
+## Featured Projects
+
+### AI-Based Bug Detection and Automatic Code Correction
+An AI-powered software testing platform designed to identify potential bugs and suggest code corrections.
+
+[View Project](https://github.com/BALAKUMAR019/SOFTWARE-ERROR-AND-BUG-DETECTION)
+
+## GitHub Profile
+
+[GitHub](https://github.com/BALAKUMAR019)
+
+---
+Always Learning | Always Building 🚀
